@@ -1,0 +1,22 @@
+[project]
+name = "sp-2025"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "aiokafka>=0.15.0",
+    "apache-beam[interactive]>=2.78.0",
+    "confluent-kafka>=2.12.0",
+    "dbldatagen>=0.4.0.post1",
+    "faststream>=0.7.8",
+    "faust-streaming>=0.15.4",
+    "jmespath>=1.1.0",
+    "packaging>=26.3",
+    "pandas<=2.4",
+    "polars>=2.2.0",
+    "pyparsing>=3.3.3",
+    "pyspark>=4.3.0",
+    "quixstreams>=3.28.1",
+    "websockets>=17.4",
+]
